@@ -1,0 +1,33 @@
+# Environments and Secrets
+.env
+.env*.local
+.env.local
+.venv
+venv
+env
+
+# Python Cache and Build
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Node / Frontend Build
+node_modules/
+.next/
+*.tsbuildinfo
+.eslintcache
+
+# Project specific upload & output folders
+uploads/
+analysis_outputs/
+
+# OS specific files
+.DS_Store
+Thumbs.db
